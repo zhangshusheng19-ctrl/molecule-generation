@@ -1,9 +1,42 @@
-# Python bytecode cache:
-__pycache__/
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+*.exe
+*.out
 
-# Package installation:
-.eggs/
+# Build directories
+build/
+dist/
+cmake-build-*/
+
+# Dependencies
+venv/
+.venv/
+__pycache__/
 *.egg-info/
 
-# Model checkpoints:
-*_best.pkl
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
+```
