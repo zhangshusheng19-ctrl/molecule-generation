@@ -1,9 +1,47 @@
-# Python bytecode cache:
+```
+# Compiled and binary files
+*.so
+*.o
+*.exe
+*.dll
+*.class
+*.pyc
+*.obj
+*.out
+
+# Build artifacts
+build/
+dist/
+target/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
 __pycache__/
+.mypy_cache/
+.pytest_cache/
+.gradle/
 
-# Package installation:
-.eggs/
-*.egg-info/
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
 
-# Model checkpoints:
-*_best.pkl
+# Logs
+*.log
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# System files
+.DS_Store
+Thumbs.db
+.env
+.env.local
+*.env.*
+```
