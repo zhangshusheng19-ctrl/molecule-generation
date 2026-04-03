@@ -1,46 +1,41 @@
 ```
-# Compiled and binary files
-*.so
+# Compiled and build artifacts
 *.o
-*.exe
-*.dll
-*.class
-*.pyc
 *.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+*.exe
 *.out
 
-# Build artifacts
+# Build directories
 build/
 dist/
-target/
+cmake-build-*/
 
 # Dependencies
-node_modules/
 venv/
 .venv/
 __pycache__/
-.mypy_cache/
-.pytest_cache/
-.gradle/
+*.egg-info/
 
-# Editors and IDEs
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
-*.tmp
 
-# Logs
+# Logs and temp files
 *.log
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
+*.tmp
 
 # System files
 .DS_Store
 Thumbs.db
+
+# Environment
 .env
 .env.local
 *.env.*
